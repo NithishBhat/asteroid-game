@@ -2,6 +2,8 @@
 
 My take on the classic arcade game Asteroids, built in Unity with C#. You fly a small ship, shoot rocks that break into smaller pieces when hit, and try to stay alive as long as you can; a timer on screen shows how long you lasted. The repo has the full Unity project and a build that runs in the browser.
 
+![Asteroids running in the browser](docs/screenshot.png)
+
 ## How it works
 
 The ship moves with real 2D physics: rotating and thrusting apply forces, so it drifts like it would in space. Left Ctrl fires a bullet in the direction you're facing, and bullets disappear after two seconds. Big asteroids split into two smaller rocks when shot; small ones are destroyed. Anything that flies off one edge of the screen comes back on the opposite side.
